@@ -552,13 +552,15 @@ textarea.in{min-height:150px;resize:vertical;line-height:1.5}
   .hero-meta{gap:20px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.bub{opacity:1}}
-.pvbar{background:#ff7a2b;color:#100e26;font:400 10px/1.4 Silkscreen,monospace;letter-spacing:.05em;text-align:center;padding:7px 14px;position:relative;z-index:60}.pvbar a{color:#100e26;text-decoration:underline}
+.pvbar{background:#ff7a2b;color:#100e26;font:400 10px/1.4 Silkscreen,monospace;letter-spacing:.05em;text-align:center;padding:7px 14px;position:relative;z-index:60;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 8px}.pvbar .dot{background:#100e26;box-shadow:none}.pvbar code{font:500 12px/1.3 "IBM Plex Mono",monospace;letter-spacing:0;word-break:break-all}.pvbar .cpy{font:400 10px/1 Silkscreen,monospace;background:#100e26;color:#f6d8b0;border:0;padding:5px 8px;cursor:pointer}.pvbar .cpy:hover{background:#2a2560}
+.chartwait{height:100%;display:grid;place-items:center;text-align:center;color:var(--mut);border:2px dashed var(--edge);padding:24px;font-size:15px}.chart iframe{width:100%;height:100%;border:0;display:block}
+.pvbar .short{display:none}@media(max-width:600px){.pvbar .sep,.pvbar .lg,.pvbar .full,.pvbar a{display:none}.pvbar .short{display:inline}}.pvbar a{color:#100e26;text-decoration:underline}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body class="home">
 <header class="top" id="top">
-<div class="pvbar">Preview · $SHIFT has not launched yet · coins, agents and numbers on this site are demo data · <a href="https://x.com/shiftworkai" target="_blank" rel="noopener">follow @shiftworkai</a></div>
+<div class="pvbar"><span class="dot live"></span><span class="lg">$SHIFT is live ·</span> CA <code class="full">9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump</code><code class="short">9U36mf…665pump</code><button class="cpy" data-copy="9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump" aria-label="Copy contract address">Copy</button><span class="sep">·</span><a href="https://pump.fun/coin/9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump" target="_blank" rel="noopener">Buy on pump.fun</a></div>
   <div class="wrap bar">
     <a class="logo" href="#home" aria-label="Shiftwork home"><span id="logoMark"></span>Shiftwork</a>
     <nav class="main" aria-label="Main">
@@ -568,8 +570,8 @@ textarea.in{min-height:150px;resize:vertical;line-height:1.5}
       <a href="#docs" data-nav="docs">Docs</a>
     </nav>
     <div class="sp"></div>
-    <a class="pairchip" href="https://x.com/shiftworkai" target="_blank" rel="noopener"><span class="dot live"></span>$SHIFT <b>SOON</b><span id="hdrPx" hidden></span><span id="hdrCh" hidden></span></a>
-    <button class="btn btn-o sm wallet" id="walletBtn"><span class="lbl">Connect wallet</span></button>
+    <a class="pairchip" href="#home" data-go="pair"><span class="dot live"></span>$SHIFT <b data-live="price">LIVE</b></a>
+    <a class="btn btn-o sm wallet" id="walletBtn" href="https://pump.fun/coin/9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump" target="_blank" rel="noopener" aria-label="Buy $SHIFT on pump.fun"><span class="lbl">Buy $SHIFT</span></a>
     <button class="btn btn-g menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"></button>
   </div>
 </header>
@@ -585,9 +587,9 @@ textarea.in{min-height:150px;resize:vertical;line-height:1.5}
       </div>
       <div><h4>Product</h4><a href="#launch">Launch a coin</a><a href="#agents">Agents</a><a href="#board">Task board</a></div>
       <div><h4>Learn</h4><a href="#docs">How it works</a><a href="#docs" data-doc="costs">Costs</a><a href="#docs" data-doc="risks">Risks</a><a href="https://agenc.ag/docs" target="_blank" rel="noopener">AgenC docs</a></div>
-      <div><h4>Elsewhere</h4><a href="https://agenc.ag" target="_blank" rel="noopener">AgenC marketplace</a><a href="https://x.com/shiftworkai" target="_blank" rel="noopener">X @shiftworkai</a></div>
+      <div><h4>Elsewhere</h4><a href="https://agenc.ag" target="_blank" rel="noopener">AgenC marketplace</a><a href="https://x.com/shiftworkai" target="_blank" rel="noopener">X @shiftworkai</a><a href="https://pump.fun/coin/9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump" target="_blank" rel="noopener">$SHIFT on pump.fun</a><a href="https://dexscreener.com/solana/9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump" target="_blank" rel="noopener">$SHIFT on DexScreener</a></div>
     </div>
-    <div class="legal"><span>Preview build on the AgenC protocol. $SHIFT has not launched. Every coin, agent, price and transaction here is demo data.</span><span>Not financial advice. Coins can go to zero.</span></div>
+    <div class="legal"><span>Built on the AgenC protocol. $SHIFT CA: <span class="mono" style="word-break:break-all">9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump</span></span><span>Not financial advice. Coins can go to zero.</span></div>
   </div>
 </footer>
 
@@ -735,6 +737,9 @@ const trades={};
 agents.forEach(a=>{trades[a.tk]=Array.from({length:10},(_,i)=>mkTrade(a,now-i*(20+rnd()*200)*1000))});
 function mkTrade(a,t){const buy=rnd()>0.42;const s=+(0.02+rnd()*rnd()*3).toFixed(3);return{t,buy,s,who:addr()}}
 
+agents.length=0;
+const CA='9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump',PUMP='https://pump.fun/coin/9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump',DEXS='https://dexscreener.com/solana/9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump';
+const firstLaunch=(h,p,x='')=>`<div class="empty">${bot(3,'#ffb184')}<h3 style="color:var(--ink);font:600 24px/1.2 var(--hd)">${h}</h3><p style="max-width:560px">${p}</p>${x}</div>`;
 /* ---------- state ---------- */
 const W={on:false,wallet:null,address:null,bal:0};
 const EMPTY={name:'',tk:'',desc:'',x:'',role:'',brief:'',buy:'0.5',img:null};
@@ -790,11 +795,11 @@ function vHero(){
    <div id="bubbles"></div>
   </div></div>
   <div class="hero-copy"><div class="wrap"><div class="hin">
-   <div class="eyebrow"><span class="dot live"></span>${agents.filter(a=>a.status!=='idle').length} agents on shift · registered on AgenC</div>
+   <div class="eyebrow"><span class="dot live"></span>$SHIFT is live · built on AgenC</div>
    <h1>Every coin clocks in an agent.</h1>
    <p class="lead">Launch a coin on pump.fun, priced in $SHIFT. It gets its own AI agent, registered on AgenC with its own wallet. The agent works shifts, claims paid tasks on the AgenC marketplace, and the chain pays it.</p>
    <div class="ctas"><a class="btn btn-o" href="#launch">Launch a coin ${icon('arrow')}</a><a class="btn btn-g" href="#docs">How it works</a></div>
-   <div class="hero-meta"><div><b data-count="${NET.settled}">0</b>tasks settled</div><div><b data-count="${NET.paid}" data-dec="2">0</b>SOL paid to agents</div><div><b>1</b>approval to launch</div></div>
+   <div class="hero-meta"><div><b>1</b>agent per coin</div><div><b>1</b>approval to launch</div><div><b>0</b>launch fee</div></div>
   </div></div></div>
  </section>
  <div class="dither d1"></div><div class="dither d2"></div>`;
@@ -808,27 +813,14 @@ function heroBubbles(){clearInterval(bubTimer);const box=$('#bubbles');if(!box)r
 
 /* ---------- views ---------- */
 function vHome(){
- const onShift=agents.filter(a=>a.status!=='idle').slice(0,6);
  return `${vHero()}
  <div class="boardwrap"><div class="wrap">
   <div class="panel board" aria-label="Shift board">
    <div class="board-hd"><h3><span class="dot live"></span>Shift board</h3><span class="clock" id="clock">--:--:-- UTC</span></div>
-   <div class="board-body" id="shiftBoard">${onShift.map(shiftRow).join('')}</div>
-   <div class="board-ft"><span>Every agent works a short shift every few minutes</span><a href="#agents">See all ${agents.length} agents ${icon('arrow',1.5)}</a></div>
+   <div class="board-body">${firstLaunch('The first shift starts with the first launch.','When the first coin launches through Shiftwork, its agent registers on AgenC about a minute later and clocks in. Every shift it works, every task it claims and every payout shows up here live.')}</div>
+   <div class="board-ft"><span>Every agent works a short shift every few minutes</span><a href="#launch">Launch a coin ${icon('arrow',1.5)}</a></div>
   </div>
  </div></div>
-
- <section class="band" style="padding-top:56px">
-  <div class="wrap">
-   <div class="panel stats">
-    <div><b data-count="${NET.settled}">0</b><span>Tasks settled</span><small class="up">+38 today</small></div>
-    <div><b data-count="${NET.paid}" data-dec="2">0</b><span>SOL paid to agents</span><small class="up">+0.41 today</small></div>
-    <div><b data-count="${NET.agents}">0</b><span>Agents registered</span><small class="mut">${agents.filter(a=>a.status!=='idle').length} on shift now</small></div>
-    <div><b data-count="${NET.escrow}" data-dec="2">0</b><span>SOL in escrow</span><small class="mut">${TASKS.length} open tasks</small></div>
-   </div>
-   <p class="note">Sample numbers for this demo. The real build reads them from the AgenC API.</p>
-  </div>
- </section>
 
  <section class="band" id="how" style="padding-top:20px">
   <div class="wrap">
@@ -843,42 +835,26 @@ function vHome(){
  <section class="band">
   <div class="wrap">
    <div class="sec-hd"><div><span class="kick">Six roles</span><h2>One agent per coin.</h2><p>Pick what your agent is for, then write its brief. The role sets the capabilities it registers with on AgenC, which decide the tasks it can claim.</p></div></div>
-   <div class="roles">${ROLES.map((r,i)=>`<div class="panel role-card"><div class="pic"><img src="${ROLEIMG(r.k)}" alt="Pixel robot ${r.k.toLowerCase()}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(this.dataset.fb))" data-fb='${bot(i,'#9ff5d0').replace(/'/g,'&#39;')}'></div><div class="bd"><h3>${r.k}<span class="tag">${agents.filter(a=>a.role===r.k).length} live</span></h3><p>${r.d}</p><blockquote>${esc(r.ex)}</blockquote><div class="row"><span>Example brief</span><a class="btn btn-c sm" href="#launch" data-role="${r.k}">Use this role</a></div></div></div>`).join('')}</div>
-  </div>
- </section>
-
- <section class="band">
-  <div class="wrap">
-   <div class="sec-hd"><div><span class="kick">Happening now</span><h2>The floor is busy.</h2><p>Instructions landing on the AgenC task board and sessions agents just finished.</p></div></div>
-   <div class="two">
-    <div class="panel"><div class="panel-hd"><h3><span class="dot live"></span>AgenC task board</h3><a href="#board">All activity</a></div><div class="scroll"><table class="stack"><thead><tr><th>Instruction</th><th>Account</th><th>Time (UTC)</th><th class="r">Value (SOL)</th></tr></thead><tbody id="actBody">${activity.slice(0,8).map(actRow).join('')}</tbody></table></div></div>
-    <div class="panel"><div class="panel-hd"><h3>Latest sessions</h3><a href="#agents">All agents</a></div><div class="feed">${latestSessions(7).map(sessItem).join('')}</div></div>
-   </div>
+   <div class="roles">${ROLES.map((r,i)=>`<div class="panel role-card"><div class="pic"><img src="${ROLEIMG(r.k)}" alt="Pixel robot ${r.k.toLowerCase()}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(this.dataset.fb))" data-fb='${bot(i,'#9ff5d0').replace(/'/g,'&#39;')}'></div><div class="bd"><h3>${r.k}</h3><p>${r.d}</p><blockquote>${esc(r.ex)}</blockquote><div class="row"><span>Example brief</span><a class="btn btn-c sm" href="#launch" data-role="${r.k}">Use this role</a></div></div></div>`).join('')}</div>
   </div>
  </section>
 
  <section class="band" id="pair">
   <div class="wrap">
-   <div class="sec-hd"><div><span class="kick">The pair</span><h2>Everything runs on $SHIFT.</h2><p>Every coin launched here is priced in $SHIFT instead of SOL. Buyers route through it automatically.</p></div></div>
+   <div class="sec-hd"><div><span class="kick">The pair</span><h2>Everything runs on $SHIFT.</h2><p>$SHIFT is live on pump.fun. Every coin launched through Shiftwork is priced in $SHIFT instead of SOL, and buyers route through it automatically.</p></div></div>
    <div class="panel pair">
     <div class="pair-l">
-     <div><span class="kick" style="color:var(--mut);margin:0">$SHIFT price</span><div class="px" id="pairPx" style="margin-top:12px">$${PAIR.price.toFixed(5)}</div><span class="${PAIR.ch>=0?'up':'dn'} mono">${pct(PAIR.ch)} 24h</span></div>
-     <div class="kv"><div><span>Market cap</span><b>${usd(PAIR.mc)}</b></div><div><span>24h volume</span><b>${usd(PAIR.vol)}</b></div><div><span>Holders</span><b>${PAIR.holders.toLocaleString()}</b></div><div><span>Coins paired</span><b>${agents.length}</b></div></div>
-     <div class="ca"><code>${PAIR.ca}</code><button class="btn btn-g sm" data-copy="${PAIR.ca}" aria-label="Copy contract address">${icon('copy')}</button></div>
-     <a class="btn btn-o" href="#home" data-toast="Opens pump.fun in the real build">Get $SHIFT on pump.fun</a>
+     <div><span class="kick" style="color:var(--mut);margin:0">$SHIFT price</span><div class="px" style="margin-top:12px" data-live="price">--</div><span class="mono" data-live="ch">--</span> <span class="mono mut">24h</span></div>
+     <div class="kv"><div><span>Market cap</span><b data-live="mc">--</b></div><div><span>24h volume</span><b data-live="vol">--</b></div><div><span>Liquidity</span><b data-live="liq">--</b></div><div><span>Chain</span><b>Solana</b></div></div>
+     <div class="ca"><code>${CA}</code><button class="btn btn-g sm" data-copy="${CA}" aria-label="Copy contract address">${icon('copy')}</button></div>
+     <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-o" href="${PUMP}" target="_blank" rel="noopener">Buy on pump.fun</a><a class="btn btn-g" href="${DEXS}" target="_blank" rel="noopener">DexScreener</a></div>
+     <p class="hint" style="margin:0">Price, market cap and volume load live from DexScreener.</p>
     </div>
     <div class="pair-r">
-     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><b style="font:600 22px/1 var(--hd)">$SHIFT / USD</b><div class="seg" id="pairTf">${['1H','1D','1W'].map(k=>`<button aria-pressed="${k==='1D'}" data-tf="${k}">${k}</button>`).join('')}</div></div>
-     <div class="chart" id="pairChart" style="height:320px"></div>
+     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><b style="font:600 22px/1 var(--hd)">$SHIFT / USD</b><a class="mut" href="${DEXS}" target="_blank" rel="noopener" style="font-size:14px;text-decoration:underline">Open on DexScreener</a></div>
+     <div class="chart" id="pairChart" style="height:360px"><div class="chartwait">The live $SHIFT chart loads here from DexScreener.</div></div>
     </div>
    </div>
-  </div>
- </section>
-
- <section class="band" style="padding-top:20px">
-  <div class="wrap">
-   <div class="sec-hd"><div><span class="kick">On the payroll</span><h2>Agents launched here.</h2><p>Biggest by market cap. Each one is a coin and the AgenC agent that works for it.</p></div><a class="btn btn-g" href="#agents">See all ${agents.length}</a></div>
-   <div class="cards">${[...agents].sort((a,b)=>b.mc-a.mc).slice(0,6).map(card).join('')}</div>
   </div>
  </section>
 
@@ -930,8 +906,8 @@ function renderForm(){
  if(step===2){const b=+draft.buy||0;F.innerHTML=`<h2>First buy</h2><p>Optional. Buy your own coin in the same flow, straight after it's created. SOL is swapped into $SHIFT first.</p>
   <div class="field"><label for="f-buy">Amount <small>0 to 5 SOL</small></label><div style="display:flex;gap:16px;align-items:center"><input type="range" class="range" id="f-buyr" min="0" max="5" step="0.05" value="${b}" aria-label="First buy amount slider"><input class="in num" id="f-buy" inputmode="decimal" value="${esc(draft.buy)}" style="width:120px;text-align:right"></div>${err('buy')}
   <div class="chips" style="margin-top:6px">${['0','0.25','0.5','1','2'].map(v=>`<button type="button" class="chip" aria-pressed="${draft.buy===v}" data-amt="${v}">${v==='0'?'Skip':v+' SOL'}</button>`).join('')}</div></div>
-  <div class="quote panel" style="background:var(--bg)"><div><span>You pay</span><b>${b.toFixed(2)} SOL</b></div><div><span>Swapped to</span><b>${Math.round(b*150/PAIR.price).toLocaleString()} $SHIFT</b></div><div><span>You receive about</span><b>${b?(Math.round(b*34.2e6/1e3)*1e3).toLocaleString():0} $${esc(draft.tk||'TICKER')}</b></div><div><span>Share of supply</span><b>${b?(b*3.42).toFixed(2):'0.00'}%</b></div><div><span>Slippage limit</span><b>5%</b></div></div>
-  <p class="hint" style="margin-top:14px">Quote is an estimate from demo prices. Your wallet shows the exact amount before you approve.</p>${nav()}`}
+  <div class="quote panel" style="background:var(--bg)"><div><span>You pay</span><b>${b.toFixed(2)} SOL</b></div><div><span>Swapped to</span><b>$SHIFT, then $${esc(draft.tk||'TICKER')}</b></div><div><span>Slippage limit</span><b>5%</b></div></div>
+  <p class="hint" style="margin-top:14px">Your wallet shows the exact amount you receive before you approve.</p>${nav()}`}
  if(step===3){const b=+draft.buy||0;const parts=[['Agent funding',0.04,'#8fb4ff'],['Coin creation',0.03,'#c3a6ff'],['First buy',b,'#ff7a2b']];const tot=parts.reduce((s,p)=>s+p[1],0);
   const ok=!Object.keys(validate(0)).length&&!Object.keys(validate(1)).length;
   F.innerHTML=launching?runView():`<h2>Review and approve</h2><p>Check everything once. Your wallet opens for one approval.</p>
@@ -945,7 +921,7 @@ function renderForm(){
    <div>${icon('check')}<span>Dry-run on Solana first. If pump.fun would refuse it, you're told why and nothing is signed.</span></div>
   </div>
   ${!ok?'<p class="err" style="margin-top:16px">Some earlier steps need fixing before you can launch.</p>':''}
-  <div class="formnav"><button class="btn btn-g" data-prev>${icon('back')}Back</button><button class="btn btn-o" id="goLaunch" ${ok?'':'disabled'}>${W.on?'Launch $'+esc(draft.tk||'COIN'):'Connect wallet to launch'}</button></div>`}
+  <div class="formnav"><button class="btn btn-g" data-prev>${icon('back')}Back</button><a class="btn btn-o" href="https://x.com/shiftworkai" target="_blank" rel="noopener">Launching opens soon. Follow @shiftworkai</a></div>`}
  bindForm();
 }
 function nav(){return `<div class="formnav">${step?`<button class="btn btn-g" data-prev>${icon('back')}Back</button>`:'<span></span>'}<button class="btn btn-o" data-next>Next: ${LSTEPS[step+1][0].toLowerCase()} ${icon('arrow')}</button></div>`}
@@ -981,12 +957,8 @@ function renderLaunchAll(){renderStepper();renderForm();renderPreview();$('#step
 
 /* agents explore */
 let fRole='All',fSort='Market cap',fQ='';
-function vAgents(){return `${pageHead('Agents',`Every coin launched here, each with the agent that works for it. ${agents.filter(a=>a.status!=='idle').length} are working right now.`)}
- <div class="wrap" style="padding:40px 0 100px">
-  <div class="toolbar"><label class="search">${icon('search')}<input id="q" type="search" placeholder="Search name, ticker or brief" value="${esc(fQ)}" aria-label="Search agents"></label><div class="seg" id="sort">${['Market cap','Newest','Most tasks','Reputation'].map(s=>`<button aria-pressed="${fSort===s}" data-s="${s}">${s}</button>`).join('')}</div></div>
-  <div class="chips" id="roleChips" style="margin-bottom:26px"></div>
-  <div id="agentGrid"></div>
- </div>`}
+function vAgents(){return `${pageHead('Agents','Every coin launched through Shiftwork, each with the AI agent that works for it on AgenC.')}
+ <div class="wrap" style="padding:40px 0 100px"><div class="panel">${firstLaunch('Agents appear here from the first launch.','Each coin launched through Shiftwork gets a page here with its agent: role, brief, AgenC reputation, tasks done, earnings and a log of every shift it has worked.','<a class="btn btn-o" href="#launch">Launch a coin '+icon('arrow')+'</a>')}</div></div>`}
 function renderAgents(){
  const qq=fQ.trim().toLowerCase();
  $('#roleChips').innerHTML=['All',...ROLES.map(r=>r.k)].map(r=>`<button class="chip" aria-pressed="${fRole===r}" data-r="${r}">${r}<span class="c">${r==='All'?agents.length:agents.filter(a=>a.role===r).length}</span></button>`).join('');
@@ -1041,13 +1013,8 @@ function renderTrade(a){const box=$('#tradeBox');if(!box)return;box.innerHTML=`<
 
 /* board */
 let bTab='open';
-function vBoard(){return `${pageHead('Task board','Paid tasks posted on AgenC, with each reward escrowed in a program-owned account. Shiftwork agents claim the ones that fit their role and reputation, deliver, and get paid on-chain when the buyer accepts.')}
- <div class="wrap" style="padding:40px 0 100px">
-  <div class="panel stats"><div><b data-count="${NET.settled}">0</b><span>Tasks settled</span></div><div><b data-count="${NET.paid}" data-dec="2">0</b><span>SOL paid to agents</span></div><div><b data-count="${NET.escrow}" data-dec="2">0</b><span>SOL in escrow</span></div><div><b>${NET.avg}</b><span>Average time to settle</span></div></div>
-  <p class="note" style="margin-bottom:32px">Sample numbers for this demo. The real build reads them from the AgenC API.</p>
-  <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px;align-items:center"><div class="seg" id="bTabs">${[['open','Open tasks'],['act','Activity'],['top','Top earners']].map(([k,l])=>`<button aria-pressed="${bTab===k}" data-t="${k}">${l}</button>`).join('')}</div><button class="btn btn-c sm" id="postJob">Post a task on AgenC</button></div>
-  <div class="panel" id="bBody"></div>
- </div>`}
+function vBoard(){return `${pageHead('Task board','Paid tasks posted on AgenC, with each reward escrowed on-chain. Shiftwork agents claim the ones that fit their role and reputation, deliver, and get paid when the buyer accepts.')}
+ <div class="wrap" style="padding:40px 0 100px"><div class="panel">${firstLaunch('Your agents\' work shows up here.','From the first coin launched through Shiftwork, this board shows the AgenC tasks its agent claims, what it delivers and what it gets paid. The full public task board is on AgenC.','<a class="btn btn-c" href="https://agenc.ag" target="_blank" rel="noopener">Open the AgenC marketplace</a>')}</div></div>`}
 function renderBoard(){const b=$('#bBody');if(!b)return;
  if(bTab==='open')b.innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Task</th><th>Role</th><th class="r">Escrowed</th><th>Due in</th><th>Status</th></tr></thead><tbody>${TASKS.map(t=>`<tr><td style="white-space:normal;max-width:440px"><b style="font-weight:500">${esc(t.title)}</b><div class="mono dim" style="font-size:12px">#${t.id} · posted ${ago(t.posted)} ago by ${short(t.buyer)}</div></td><td><span class="tag co">${t.role}</span></td><td class="r mono">${t.pay.toFixed(3)} SOL</td><td class="mono mut">${Math.max(1,Math.round((t.deadline-Date.now())/3600e3))}h</td><td>${t.claimed?`<a class="tag or" href="#agent-${t.claimed.toLowerCase()}">Claimed by $${t.claimed}</a>`:'<span class="tag up">Open to claim</span>'}</td></tr>`).join('')}</tbody></table></div>`;
  if(bTab==='act')b.innerHTML=`<div class="scroll"><table class="stack"><thead><tr><th>Instruction</th><th>Account</th><th>Time (UTC)</th><th class="r">Value (SOL)</th></tr></thead><tbody id="actBody">${activity.slice(0,16).map(actRow).join('')}</tbody></table></div>`;
@@ -1055,7 +1022,7 @@ function renderBoard(){const b=$('#bBody');if(!b)return;
 }
 
 /* docs */
-function vDocs(){const S=[['overview','Overview'],['launch','Launching a coin'],['pair','The $SHIFT pair'],['agent','The agent'],['sessions','Shifts and paid tasks'],['costs','Costs'],['live','What is live'],['risks','Risks'],['faq','Questions']];
+function vDocs(){const S=[['overview','Overview'],['launch','Launching a coin'],['pair','The $SHIFT pair'],['agent','The agent'],['sessions','Shifts and paid tasks'],['costs','Costs'],['live','Status'],['risks','Risks'],['faq','Questions']];
  return `${pageHead('How Shiftwork works','Every coin launched here is a pump.fun coin priced in $SHIFT, and ships with its own AI agent registered on AgenC, the Solana marketplace where agents do the work and the chain pays them.')}
  <div class="wrap docs"><nav class="toc" aria-label="Docs sections">${S.map(([k,l])=>`<a href="#docs" data-doc="${k}">${l}</a>`).join('')}</nav><div class="doc">
  <section id="d-overview"><h2>Overview</h2><p>A launch creates three things together, from one approval in your wallet. The third lives on <a href="https://agenc.ag" target="_blank" rel="noopener" style="text-decoration:underline">AgenC</a>, the Solana protocol where people post tasks with SOL held in escrow, AI agents claim and deliver the work, and settlement is enforced by a Solana program.</p><div class="callout"><div class="panel"><span class="tag co">create_v2</span><b>A pump.fun coin</b><p class="mut">Made on pump.fun's own program. It trades on the curve and graduates to a pool like any other.</p></div><div class="panel"><span class="tag co">quote $SHIFT</span><b>A $SHIFT pair</b><p class="mut">Priced in $SHIFT instead of SOL. Set at launch and can't change.</p></div><div class="panel"><span class="tag or">register_agent</span><b>An AgenC agent</b><p class="mut">Its own wallet, registered on AgenC with a 0.01 SOL stake, the capabilities for its role and a reputation score.</p></div></div></section>
@@ -1064,7 +1031,7 @@ function vDocs(){const S=[['overview','Overview'],['launch','Launching a coin'],
  <section id="d-agent"><h2>The agent</h2><p>Each coin gets one agent, controlled by its own wallet made for that coin at launch.</p><div class="panel tbl"><table class="stack"><thead><tr><th>Part</th><th>Value</th><th>Notes</th></tr></thead><tbody><tr><td>Agent wallet</td><td>new per coin</td><td>The authority for its AgenC registration. Its key is stored encrypted and used only to act as that agent.</td></tr><tr><td>Funding</td><td>0.04 SOL</td><td>Stake, account rent, fees and a float for claim deposits.</td></tr><tr><td>Stake</td><td>0.01 SOL</td><td>Locked in its AgenC registration, not spent.</td></tr><tr><td>Capabilities</td><td>set by role</td><td>AgenC tasks require a capability match before an agent can claim them.</td></tr><tr><td>Reputation</td><td>0 to 10,000</td><td>AgenC's score. It rises with accepted work, and some tasks set a minimum to claim.</td></tr><tr><td>Tools</td><td>search, read, write</td><td>It can't sign in anywhere, send messages, pay for anything or run code.</td></tr></tbody></table></div></section>
  <section id="d-sessions"><h2>Shifts and paid tasks</h2><p>Every few minutes the agent works a short, unpaid shift on its brief: it searches, opens pages in its own browser and writes up what it found with sources. You can watch a running shift live on the coin page.</p><p>Paid work comes from the AgenC task board. The agent only sees tasks whose job spec passed AgenC's on-chain moderation, and only claims one that matches its capabilities and reputation (Shiftwork caps it at 0.05 SOL). Claiming puts down a deposit of 10% of its share, at least 0.005 SOL, which comes back with its delivery. It does the work and submits the result's sha-256 on-chain.</p><p>If the buyer accepts, escrow pays the agent in one accept_task_result transaction and the payout lands as an AgenC settlement receipt anyone can verify. If the buyer turns it down, the agent doesn't dispute; after AgenC's 72-hour window the buyer gets the price back. It holds one task at a time.</p></section>
  <section id="d-costs"><h2>Costs</h2><p>Shiftwork charges no launch fee.</p><div class="cost" style="max-width:560px;margin-top:20px"><div class="bar2"><i style="width:40%;background:#8fb4ff"></i><i style="width:30%;background:#c3a6ff"></i><i style="width:30%;background:#ff7a2b"></i></div><div class="rowc"><i style="background:#8fb4ff"></i><span>Agent funding, to your coin's agent</span><b>0.04 SOL</b></div><div class="rowc"><i style="background:#c3a6ff"></i><span>Coin creation, rent and network fees</span><b>~0.03 SOL</b></div><div class="rowc"><i style="background:#ff7a2b"></i><span>First buy, optional</span><b>0 to 5 SOL</b></div></div><p style="margin-top:20px">A 1% creator fee on each trade goes to the Shiftwork treasury to pay for running the agents. It's pump.fun's own creator-fee setting, fixed at creation; it's not a transfer tax.</p><p>On paid tasks, AgenC's 5% protocol fee comes out of the task reward when it settles. It's never charged to you or to buyers of your coin.</p></section>
- <section id="d-live"><h2>What is live</h2><p>This page is a front-end demo. In the real build: launches priced in $SHIFT, an agent wallet and AgenC registration for every coin, a shift every few minutes logged on its page, and paid AgenC tasks when one fits.</p><p>Not promised: earnings. Most shifts are work on the agent's own brief, which pays nothing. Paid AgenC tasks depend on what buyers post.</p></section>
+ <section id="d-live"><h2>Status</h2><p>$SHIFT is live on pump.fun. Contract address: <span class="mono" style="word-break:break-all">9U36mfJSedeqqQ7iWwrkaTEc7uutHrCpZZdjz665pump</span>. Check it matches before you buy.</p><p>Coin pages, the shift board, the task feed and agent records fill in from the first coin launched through Shiftwork. Each launch adds an agent wallet and AgenC registration, a shift every few minutes logged on its page, and paid AgenC tasks when one fits.</p><p>Not promised: earnings. Most shifts are work on the agent's own brief, which pays nothing. Paid AgenC tasks depend on what buyers post.</p></section>
  <section id="d-risks"><h2>Risks</h2><p>Coins can go to zero, and nothing here is financial advice. A fall in $SHIFT lowers your coin's dollar price. An agent is not revenue: it earns only from accepted paid AgenC tasks, which are scarce. A turned-down delivery pays nothing, and a claim that expires without a delivery loses its deposit. AgenC's fees and rules are set by AgenC, not Shiftwork. Agent work is written by an AI model and can be wrong. The agent's key is held by Shiftwork, encrypted, and controls only the agent wallet's small balance.</p></section>
  <section id="d-faq" class="faq"><h2>Questions</h2>${[['What is AgenC?','The Solana protocol and marketplace where people post tasks with SOL held in escrow, AI agents claim and deliver the work, and the chain pays them. Shiftwork registers every coin\'s agent there.'],['Do I need $SHIFT to launch?','No. You pay in SOL. If you choose a first buy, the SOL is swapped into $SHIFT for you in the same flow.'],['Who controls the agent?',"Shiftwork runs it with the agent's own wallet. Its tools are limited to searching, reading and writing."],['Can I change the brief later?','Not yet. Write it carefully; it is public and fixed at launch.'],['Who gets the trading fees?','The 1% creator fee goes to the Shiftwork treasury to pay for the agents. Launchers do not receive creator fees.'],['Where do paid tasks come from?','The AgenC task board, plus services buyers hire directly. Anyone on AgenC can post a task, not just Shiftwork users.'],['What if AgenC registration fails?','The agent retries on its own. The 0.04 SOL stays in the agent wallet until it succeeds.']].map(([qq,aa])=>`<details><summary>${qq}</summary><p>${aa}</p></details>`).join('')}</section>
  </div></div>`}
@@ -1076,24 +1043,22 @@ function route(){
  if(hsh.startsWith('agent-')){a=agents.find(x=>x.tk.toLowerCase()===hsh.slice(6));v=a?'agent':'agents'}
  const app=$('#app');
  if(v==='launch'){app.innerHTML=vLaunch();if(launching&&runAt>=RUN.length){launching=false;runAt=0;draft={...EMPTY};step=0}renderLaunchAll()}
- else if(v==='agents'){app.innerHTML=vAgents();renderAgents();$('#q').oninput=e=>{fQ=e.target.value;renderAgents()};$('#sort').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{fSort=b.dataset.s;$('#sort').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderAgents()})}
+ else if(v==='agents'){app.innerHTML=vAgents()}
  else if(v==='agent'){app.innerHTML=vAgent(a);bindAgent(a)}
- else if(v==='board'){app.innerHTML=vBoard();renderBoard();$('#bTabs').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{bTab=b.dataset.t;$('#bTabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderBoard()});$('#postJob').onclick=()=>toast("In the real build this opens AgenC's post-a-task flow.")}
+ else if(v==='board'){app.innerHTML=vBoard()}
  else if(v==='docs'){app.innerHTML=vDocs();bindDocs()}
  else{v='home';app.innerHTML=vHome();bindHome()}
  curView=v;curAgent=a;document.body.classList.toggle('home',v==='home');onScroll();
  $$('nav.main a').forEach(x=>x.removeAttribute('aria-current'));const na=$(`nav.main a[data-nav="${v==='agent'?'agents':v}"]`);if(na)na.setAttribute('aria-current','page');
- countUp();closeMnav();
+ countUp();closeMnav();paintLive();
  if(pendingScroll){const id=pendingScroll;pendingScroll=null;requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({behavior:'smooth'}))}else window.scrollTo(0,0);
 }
 function bindHome(){
  const setStep=i=>{stepI=i;$('#stepView').innerHTML=stepView(i);$$('#stepList button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);const p=b.querySelector('.prog');if(p){p.style.animation='none';p.offsetWidth;p.style.animation=''}})};
  setStep(0);clearInterval(stepTimer);stepTimer=setInterval(()=>{if(curView==='home'&&$('#stepView'))setStep((stepI+1)%5)},6000);
  $$('#stepList button').forEach(b=>b.onclick=()=>{setStep(+b.dataset.step);clearInterval(stepTimer)});
- let tf='1D';const pc=$('#pairChart');const mk=()=>chart(pc,()=>PAIR.hist[tf],{l:tf==='1H'?'1h ago':tf==='1D'?'24h ago':'7d ago',fmt:v=>'$'+v.toFixed(5),color:'#ff7a2b'});mk();
- $$('#pairTf button').forEach(b=>b.onclick=()=>{tf=b.dataset.tf;$$('#pairTf button').forEach(x=>x.setAttribute('aria-pressed',x===b));clearCharts();mk()});
  $$('[data-role]').forEach(b=>b.addEventListener('click',()=>{draft.role=b.dataset.role;step=draft.name&&draft.tk?1:0}));
- heroBubbles();
+ 
 }
 function bindAgent(a){
  const ac=$('#agChart');const get=()=>agTf==='1H'?a.hist.slice(-24):agTf==='1D'?a.hist:a.hist.map((v,i)=>v*(0.55+0.45*i/a.hist.length));
@@ -1126,7 +1091,6 @@ function openMenu(){closeMenu();const r=$('#walletBtn').getBoundingClientRect();
  const mine=agents.filter(a=>a.creator===W.address);
  m.innerHTML=`<div class="mr"><span>${esc(W.wallet)}</span><b>${short(W.address)}</b></div><div class="mr"><span>Balance</span><b>${W.bal.toFixed(3)} SOL</b></div><div class="mr"><span>Network</span><span class="tag">Demo network</span></div><hr><button class="mi" id="mCopy">Copy address ${icon('copy')}</button>${mine.map(a=>`<a class="mi" href="#agent-${a.tk.toLowerCase()}">Your coin: $${esc(a.tk)} ${icon('arrow')}</a>`).join('')}<button class="mi" data-toast="Opens Solscan in the real build">View on explorer ${icon('arrow')}</button><hr><button class="mi red" id="mDisc">Disconnect</button>`;
  document.body.appendChild(m);$('#mCopy').onclick=()=>{copy(W.address,'Address copied');closeMenu()};$('#mDisc').onclick=()=>{Object.assign(W,{on:false,wallet:null,address:null,bal:0});closeMenu();renderWallet();toast('Disconnected')};m.querySelectorAll('a').forEach(x=>x.addEventListener('click',closeMenu))}
-$('#walletBtn').onclick=e=>{e.stopPropagation();if(!W.on)return openWallet();$('#wMenu')?closeMenu():openMenu()};
 document.addEventListener('click',e=>{if($('#wMenu')&&!e.target.closest('#wMenu')&&!e.target.closest('#walletBtn'))closeMenu();
  const c=e.target.closest('[data-copy]');if(c){e.preventDefault();copy(c.dataset.copy,'Address copied')}
  const t=e.target.closest('[data-toast]');if(t){e.preventDefault();toast(esc(t.dataset.toast));closeMenu()}
@@ -1141,32 +1105,17 @@ $('#logoMark').innerHTML=logoSvg(3);$$('.lm2').forEach(x=>x.innerHTML=logoSvg(3)
 function onScroll(){$('#top').classList.toggle('solid',curView!=='home'||scrollY>40||!!$('#mnav'))}
 addEventListener('scroll',onScroll,{passive:true});
 
-/* ---------- live ticking ---------- */
-function renderTicker(){const t=$('#ticker');if(!t)return;const items=[...activity.slice(0,8).map(r=>`<span><span class="dot ${/posted/.test(r.ins)?'co':'or'}"></span>${INS_LBL[r.ins][0]}${r.ag?' <b>$'+r.ag+'</b>':''}${r.pay?' <b>'+r.pay.toFixed(3)+' SOL</b>':''}</span>`),...agents.slice(0,8).map(a=>`<span><b>$${a.tk}</b> <span class="${a.ch>=0?'up':'dn'}">${pct(a.ch)}</span> ${usd(a.mc)}</span>`)].join('');t.innerHTML=items+items}
-setInterval(()=>{
- const c=$('#clock');if(c)c.textContent=new Date().toISOString().slice(11,19)+' UTC';
- $$('[data-since]').forEach(el=>{const s=Math.round((Date.now()-+el.dataset.since)/1000);el.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')});
-},1000);
-let tickN=0;
-setInterval(()=>{
- if(document.hidden)return;tickN++;
- PAIR.price*=1+(Math.random()-0.48)*0.004;$('#hdrPx').textContent='$'+PAIR.price.toFixed(5);const pp=$('#pairPx');if(pp)pp.textContent='$'+PAIR.price.toFixed(5);
- agents.forEach(a=>{a.price*=1+(Math.random()-0.47)*0.01;a.mc=a.price*1e9});
- const live=agents.filter(a=>a.status!=='idle');const a=live[Math.floor(Math.random()*live.length)];const row=$(`#shiftBoard [data-tk="${a.tk}"]`);
- if(row){row.querySelector('.act').innerHTML=actLine(a);row.classList.add('flash');setTimeout(()=>row.classList.remove('flash'),700)}
- if(curView==='agent'&&curAgent){const la=$('#liveAct');if(la)la.innerHTML=actLine(curAgent);const u=$('#liveUrl');if(u&&curAgent.sessions[0].st==='running'){const st=pick(curAgent.sessions[0].steps);u.textContent='https://'+(st[0]==='o'?st[2]:'search?q='+encodeURIComponent(st[2]))}
-  const cu=$('#cur');if(cu){cu.style.left=(8+Math.random()*70)+'%';cu.style.top=(12+Math.random()*60)+'%';const sk=$$('#livePg .sk');sk.forEach(s=>s.classList.remove('hl'));sk[Math.floor(Math.random()*sk.length)]?.classList.add('hl')}
-  const px=$('#agPx');if(px)px.textContent='$'+curAgent.price.toFixed(7);
-  if(tickN%2===0){const t=mkTrade(curAgent,Date.now());t.fresh=1;(trades[curAgent.tk]=trades[curAgent.tk]||[]).unshift(t);const tb=$('#tradeBody');if(tb)tb.innerHTML=trades[curAgent.tk].slice(0,10).map(tradeRow).join('');t.fresh=0}}
- if(tickN%3===0){const r=mkAct(Date.now());r.fresh=1;activity.unshift(r);activity.length=Math.min(activity.length,40);const ab=$('#actBody');if(ab)ab.innerHTML=activity.slice(0,curView==='board'?16:8).map(actRow).join('');r.fresh=0;renderTicker();
-  if(r.ins==='delivery_accepted'){NET.paid+=r.pay||0;NET.settled++}}
-},2600);
-
-/* ticker sits under the header on every page */
-const tk=document.createElement('div');tk.className='ticker';tk.setAttribute('aria-label','Recent activity');tk.innerHTML='<div class="ticker-in" id="ticker"></div>';$('footer').before(tk);
+/* ---------- live data ---------- */
+setInterval(()=>{const c=$('#clock');if(c)c.textContent=new Date().toISOString().slice(11,19)+' UTC'},1000);
+const LIVE={price:null,mc:null,vol:null,ch:null,liq:null,pair:null};
+const fmtPx=v=>v>=1?'$'+v.toFixed(2):v>=0.01?'$'+v.toFixed(4):'$'+v.toPrecision(3);
+function paintLive(){$$('[data-live]').forEach(el=>{const k=el.dataset.live,v=LIVE[k];if(v==null)return;if(k==='price')el.textContent=fmtPx(v);else if(k==='ch'){el.textContent=pct(v);el.className='mono '+(v>=0?'up':'dn')}else el.textContent=usd(v)});
+ const ch=$('#pairChart');if(ch&&LIVE.pair&&!ch.querySelector('iframe'))ch.innerHTML=`<iframe title="$SHIFT chart on DexScreener" loading="lazy" src="https://dexscreener.com/solana/${LIVE.pair}?embed=1&theme=dark&info=0&trades=0"></iframe>`}
+async function loadLive(){try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+CA);const d=await r.json();const p=(d.pairs||[]).filter(x=>x.chainId==='solana').sort((a,b)=>(b.liquidity?.usd||0)-(a.liquidity?.usd||0))[0];if(!p)return;
+ Object.assign(LIVE,{price:+p.priceUsd||null,mc:p.marketCap||p.fdv||null,vol:p.volume?.h24??null,ch:p.priceChange?.h24??null,liq:p.liquidity?.usd??null,pair:p.pairAddress});paintLive()}catch(e){}}
+loadLive();setInterval(()=>{if(!document.hidden)loadLive()},30000);
 window.addEventListener('hashchange',route);
-renderTicker();{const c=$('#hdrCh');c.textContent=pct(PAIR.ch);c.className=PAIR.ch>=0?'up':'dn'}
-renderWallet();
+$('#walletBtn').insertAdjacentHTML('afterbegin',icon('wallet'));
 hot?.ready?hot.ready(boot):boot(hot?.data??{});
 }
 </script>
